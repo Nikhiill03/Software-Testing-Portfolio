@@ -96,15 +96,3 @@ Test cases refer to these rules by name. The observed values were recorded durin
 | Nikhil S Bhat | 1MS23IS077 | M2 Search & Menu, M3 Cart Testing, test design and Execution |
 | Paridhi Khemka | 1MS23IS085 | M1 Location & Login Testing, Selenium automation |
 
-## 12. Risks and Mitigation
-
-| Risk | Mitigation |
-|------|------------|
-| Rules not documented | Record observed values in the Rules Register with screenshots |
-| OTP SMS delays or limits on the tester's number | Space out login attempts; mark test Blocked with reason if rate-limited |
-| Site layout changes | Keep Selenium locators in one config file |
-| Live commercial site | No real payment or order; no request flooding or repeated failed logins beyond the planned cases |
-| Location-dependent behaviour | Record the pincode used for every test |
-
-## 13. Deliverables
-Test plan, test case design, execution log, defect reports, Selenium scripts, execution summary, screenshots, conclusion.
