@@ -91,10 +91,10 @@ Test cases refer to these rules by name. The observed values were recorded durin
 
 | Member | USN | Responsibility |
 |--------|-----|----------------|
-| Akanksh Mahesh | 1MS23IS006 | M4 Offers & Checkout: test design and execution |
-| Barath K | 1MS23IS026 | M5 Session & Access: test design and execution |
-| Nikhil S Bhat | 1MS23IS077 | M2 Search & Menu, M3 Cart: test design and execution; test plan, Selenium automation |
-| Paridhi Khemka | 1MS23IS085 | M1 Location & Login: test design and execution; defect reports, execution summary and conclusion |
+| Akanksh Mahesh | 1MS23IS006 | M4 Offers & Checkout Testing, test planning and design |
+| Barath K | 1MS23IS026 | M5 Session & Access Testing, Documentation |
+| Nikhil S Bhat | 1MS23IS077 | M2 Search & Menu, M3 Cart Testing, test design and Execution |
+| Paridhi Khemka | 1MS23IS085 | M1 Location & Login Testing, Selenium automation |
 
 ## 12. Risks and Mitigation
 
